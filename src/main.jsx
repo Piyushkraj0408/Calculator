@@ -1,8 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import Pass from './paas'
+import Calculator from './calculator'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Pass />
+    <Calculator />
   </StrictMode>,
 )
